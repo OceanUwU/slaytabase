@@ -5183,7 +5183,7 @@
             "rarity": "Common",
             "type": "Attack",
             "cost": "1",
-            "description": "Deal 8 (10) damage.\nApply Doom equal to damage dealt.",
+            "description": "Deal 9 (11) damage.\nApply Doom equal to damage dealt.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -5314,8 +5314,8 @@
             "color": "necrobinder",
             "rarity": "Uncommon",
             "type": "Attack",
-            "cost": "1",
-            "description": "Deal 8 (9) damage.\nDeals 4 (6) additional damage for each card drawn during your turn.",
+            "cost": "0",
+            "description": "Deal 4 (6) damage.\nDeals 4 (6) additional damage for each card drawn during your turn.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -5500,9 +5500,9 @@
             "name": "Fear",
             "color": "necrobinder",
             "rarity": "Common",
-            "type": "Attack",
+            "type": "Skill",
             "cost": "1",
-            "description": "Ethereal.\nDeal 7 (8) damage.\nApply 1 (2) Vulnerable.",
+            "description": "Ethereal.\nApply 2 (3) Vulnerable.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -5898,7 +5898,7 @@
             "rarity": "Common",
             "type": "Attack",
             "cost": "1",
-            "description": "Deal 9 (12) damage.\nAdd Ethereal to a card in your Hand.",
+            "description": "Deal 9 (12) damage.\nAdd Ethereal to 1 (2) card (cards) in your Hand.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -6018,8 +6018,8 @@
             "color": "necrobinder",
             "rarity": "Common",
             "type": "Attack",
-            "cost": "1",
-            "description": "Retain.\nDeal 8 (11) damage to ALL enemies.",
+            "cost": "2",
+            "description": "Retain.\nDeal 12 (16) damage to ALL enemies.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7174,7 +7174,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "1",
-            "description": "Deal 6 (7) damage.\nDeals 6 (7) additional damage for each Sadness you have created this combat.",
+            "description": "Deal 6 (8) damage.\nDeals 6 (8) additional damage for each Sadness you have created this combat.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7196,7 +7196,7 @@
             "rarity": "Common",
             "type": "Attack",
             "cost": "2",
-            "description": "Deal 13 (15) damage.\nGain 6 (8) Aim.",
+            "description": "Deal 14 (17) damage.\nGain 6 (8) Aim.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7207,7 +7207,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "2",
-            "description": "Shoot an Arrow to deal 11 (14) damage and gain Stretch equal to the damage dealt.",
+            "description": "Shoot an Arrow to deal 14 (18) damage and gain Stretch equal to the damage dealt.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7283,8 +7283,8 @@
             "color": "fool",
             "rarity": "Rare",
             "type": "Skill",
-            "cost": "3",
-            "description": "Gain 14 (18) Block.\nPlay ALL “Wah” and “Ki” cards in your Hand.",
+            "cost": "2",
+            "description": "Gain 10 (14) Block.\nPlay ALL “Wah” and “Ki” cards in your Hand.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7317,7 +7317,7 @@
             "rarity": "Uncommon",
             "type": "Skill",
             "cost": "2",
-            "description": "Gain 5 (7) Block twice.\nCosts 2 less [E] if you have a Wah Melody or Ki Melody.",
+            "description": "Gain 5 (7) Block twice.\nCosts 2 less [E] if you have a “Wah” or “Ki” Melody.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7339,7 +7339,7 @@
             "rarity": "Rare",
             "type": "Attack",
             "cost": "6",
-            "description": "Deal 40 (55) damage.\nCosts 2 less [E] for each Melody you have.",
+            "description": "Deal 45 (60) damage.\nCosts 2 less [E] for each Melody you have.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7350,7 +7350,7 @@
             "rarity": "Uncommon",
             "type": "Power",
             "cost": "0",
-            "description": "Whenever an enemy dies, ALL players gain [E] ( [E]).",
+            "description": "Whenever ANYONE dies, ALL players gain [E] ( [E]).",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7394,7 +7394,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "1",
-            "description": "Deal 8 (9) damage.\nThe enemy takes 50 (75)% additional damage from Shots this turn.",
+            "description": "Deal 8 (9) damage.\nThe enemy takes 50 (75)% additional damage from the next Shot.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7471,7 +7471,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "2",
-            "description": "Deal 15 (20) damage.\nIf this Dislodges an Arrow, gain [E][E][E] ( [E]).",
+            "description": "Deal 16 (21) damage.\nIf this Dislodges an Arrow, gain [E][E][E] ( [E]).",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7504,7 +7504,7 @@
             "rarity": "Uncommon",
             "type": "Skill",
             "cost": "1",
-            "description": "Gain 8 (11) Block.\nTransform 1 random Sadness in your Hand into a copy of this card.",
+            "description": "Gain 9 (12) Block.\nTransform 1 random Sadness in your Hand into a copy of this card.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7515,7 +7515,7 @@
             "rarity": "Uncommon",
             "type": "Skill",
             "cost": "1",
-            "description": "Gain 4 (6) Block.\nGain 4 (6) additional Block for each Melody you have.",
+            "description": "Gain 5 (7) Block.\nGain Block an additional time for each Melody you have.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7548,7 +7548,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "1",
-            "description": "Shoot an Arrow to deal 13 (14) damage and apply 1 (2) Weak and Vulnerable.",
+            "description": "Shoot an Arrow to deal 12 (14) damage and apply 1 (2) Weak and Vulnerable.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7603,7 +7603,7 @@
             "rarity": "Uncommon",
             "type": "Skill",
             "cost": "2",
-            "description": "Next turn, gain  (5)[E]~~- [E][E][E] -~~ .\nIf you have a Wah Melody or Cho Melody, Retain your Hand this turn.",
+            "description": "Next turn, gain  (5)[E]~~- [E][E][E] -~~ .\nIf you have a “Wah” or “Cho” Melody, Retain your Hand this turn.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7614,7 +7614,7 @@
             "rarity": "Rare",
             "type": "Skill",
             "cost": "1",
-            "description": "The next  (2) “Wah” or “Cho” card (cards) you play this turn is (are) played an additional time.",
+            "description": "The next  (2) “Wah” or “Cho” card (cards) you play is (are) played an additional time.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7635,8 +7635,8 @@
             "color": "fool",
             "rarity": "Uncommon",
             "type": "Skill",
-            "cost": "1 (0)",
-            "description": "Put a card that can Shoot from your Draw Pile into your Hand.",
+            "cost": "0",
+            "description": "Put a card that can Shoot from your Draw Pile into your Hand.\n~~- Exhaust. -~~ ",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7669,7 +7669,7 @@
             "rarity": "Rare",
             "type": "Power",
             "cost": "1",
-            "description": "When you gain every Melody, gain 12 (16) Block.",
+            "description": "When you gain every Melody, gain 16 (20) Block.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7724,7 +7724,7 @@
             "rarity": "Rare",
             "type": "Attack",
             "cost": "2",
-            "description": "If the enemy is Impaled, deal 20 (25) damage and apply 2 (3) Weak and Vulnerable.",
+            "description": "If the enemy is Impaled, deal 25 (30) damage and apply 2 (3) Weak and Vulnerable.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7746,7 +7746,7 @@
             "rarity": "Rare",
             "type": "Skill",
             "cost": "1",
-            "description": "Exhaust ALL Sadness in your Hand.\nDraw 1 card for each card Exhausted.\n~~- Exhaust. -~~ ",
+            "description": "Exhaust ALL Sadness in your Hand.\nDraw 1 (2) card (cards) for each card Exhausted.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7812,7 +7812,7 @@
             "rarity": "Common",
             "type": "Attack",
             "cost": "1",
-            "description": "Shoot an Arrow to deal 7 (10) damage twice.",
+            "description": "Shoot an Arrow to deal 8 (11) damage twice.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7889,7 +7889,7 @@
             "rarity": "Rare",
             "type": "Skill",
             "cost": "0",
-            "description": "Gain 5 Aim.\nIf a non-minion enemy dies this turn, permanently increase this card's Aim by 2 (3).\nExhaust.",
+            "description": "Gain 5 Aim.\nIf your next Shot kills an enemy, permanently increase this card's Aim by 3 (4).\nExhaust.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7899,7 +7899,7 @@
             "color": "fool",
             "rarity": "Rare",
             "type": "Power",
-            "cost": "2",
+            "cost": "1",
             "description": "At the end of your turn, play the  (2) least expensive card (cards) in your Hand.",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -7922,7 +7922,7 @@
             "rarity": "Uncommon",
             "type": "Power",
             "cost": "1",
-            "description": "Whenever you gain a Cho Melody, gain 4 (6) Block.",
+            "description": "Whenever you gain a “Cho” Melody, gain 4 (6) Block.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7942,9 +7942,9 @@
             "name": "Steady Cadence",
             "color": "fool",
             "rarity": "Uncommon",
-            "type": "Attack",
-            "cost": "1",
-            "description": "Deal 10 (13) damage.\nDraw 1 card for each Melody you have.",
+            "type": "Skill",
+            "cost": "0",
+            "description": "Draw 1 card for each Melody you have.\nLose all Melodies.\n~~- Exhaust. -~~ ",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7966,7 +7966,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "3",
-            "description": "Deal 20 (25) damage.\nIf this kills an enemy, deal 30 (35) damage to ALL enemies.",
+            "description": "Deal 22 (27) damage.\nIf this kills an enemy, deal 30 (35) damage to ALL enemies.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7977,7 +7977,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "1",
-            "description": "Shoot an Arrow to deal 12 (14) damage and draw 2 (3) cards.",
+            "description": "Shoot an Arrow to deal 13 (15) damage and draw 2 (3) cards.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -7987,8 +7987,8 @@
             "color": "fool",
             "rarity": "Uncommon",
             "type": "Power",
-            "cost": "1",
-            "description": "Whenever you gain a Ki Melody, Upgrade a (2) random card (cards) in your Hand.",
+            "cost": "2",
+            "description": "Whenever you gain a “Ki” Melody, gain 8 (11) Aim.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -8009,8 +8009,8 @@
             "color": "fool",
             "rarity": "Uncommon",
             "type": "Power",
-            "cost": "1",
-            "description": "Whenever you gain a Wah Melody, deal 7 (9) damage to ALL enemies.",
+            "cost": "0",
+            "description": "Whenever you gain a “Wah” Melody, deal 7 (9) damage to a random enemy.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -8032,7 +8032,7 @@
             "rarity": "Uncommon",
             "type": "Attack",
             "cost": "2",
-            "description": "Deal 14 (18) damage to ALL enemies.\nIf you have a Cho Melody or Ki Melody, hits twice.",
+            "description": "Deal 14 (18) damage to ALL enemies.\nIf you have a “Cho” or “Ki” Melody, hits twice.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -8087,7 +8087,7 @@
             "rarity": "Rare",
             "type": "Attack",
             "cost": "2",
-            "description": "Deal 6 damage to ALL enemies.\nDeals 4 (6) additional damage for ALL your cards containing “Cho” or “Ki”.",
+            "description": "Deal 6 damage to ALL enemies.\nDeals 4 (6) additional damage for ALL your “Cho” or “Ki” cards.",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -8141,8 +8141,8 @@
             "color": "fool",
             "rarity": "Rare",
             "type": "Power",
-            "cost": "1",
-            "description": "The first time you Dislodge an Arrow each turn, gain [E] ( [E]).",
+            "cost": "1 (0)",
+            "description": "Whenever you Dislodge an Arrow, gain [E].",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
@@ -194919,7 +194919,7 @@
         },
         {
             "id": "TEST_SUBJECT",
-            "name": "Test Subject #C177",
+            "name": "Test Subject #C179",
             "type": "",
             "minHP": 100,
             "maxHP": 100,
@@ -202736,28 +202736,28 @@
             "mod": "Slay the Spire 2"
         },
         {
-            "hasIcon": false,
+            "hasIcon": true,
             "id": "LocString with Title=static_hover_tips.WAH_MELODY.title and Description=static_hover_tips.WAH_MELODY.description",
             "name": "Wah Melody",
-            "description": "Activates if you played a “Wah” card this turn.",
+            "description": "Activates if you play a “Wah” card this turn.",
             "type": "Keyword",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
         {
-            "hasIcon": false,
+            "hasIcon": true,
             "id": "LocString with Title=static_hover_tips.CHO_MELODY.title and Description=static_hover_tips.CHO_MELODY.description",
             "name": "Cho Melody",
-            "description": "Activates if you played a “Cho” card this turn.",
+            "description": "Activates if you play a “Cho” card this turn.",
             "type": "Keyword",
             "v": 2,
             "mod": "Slay the Spire 2"
         },
         {
-            "hasIcon": false,
+            "hasIcon": true,
             "id": "LocString with Title=static_hover_tips.KI_MELODY.title and Description=static_hover_tips.KI_MELODY.description",
             "name": "Ki Melody",
-            "description": "Activates if you played a “Ki” card this turn.",
+            "description": "Activates if you play a “Ki” card this turn.",
             "type": "Keyword",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -202767,6 +202767,15 @@
             "id": "LocString with Title=static_hover_tips.TAROT.title and Description=static_hover_tips.TAROT.description",
             "name": "Tarot",
             "description": "Unique cards with special effects.",
+            "type": "Keyword",
+            "v": 2,
+            "mod": "Slay the Spire 2"
+        },
+        {
+            "hasIcon": true,
+            "id": "LocString with Title=static_hover_tips.MELODY.title and Description=static_hover_tips.MELODY.description",
+            "name": "Melody",
+            "description": "Activates if you play a “Wah”, “Cho”, or “Ki” card this turn.",
             "type": "Keyword",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -203108,7 +203117,7 @@
             "hasIcon": true,
             "id": "POWER.COMPOST_POWER",
             "name": "Compost",
-            "description": "Whenever an enemy dies, ALL players gain Energy.",
+            "description": "Whenever ANYONE dies, ALL players gain Energy.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -203405,7 +203414,7 @@
             "hasIcon": true,
             "id": "POWER.DISLIKE_YOU_POWER",
             "name": "Dislike You",
-            "description": "This enemy takes 50% additional damage from Shots this turn.",
+            "description": "This enemy takes 50% additional damage from the next Shot.",
             "type": "Debuff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -204107,7 +204116,7 @@
             "hasIcon": true,
             "id": "POWER.KI_VERSE_POWER",
             "name": "Ki Verse",
-            "description": "The next “Wah” or “Cho” card you play this turn is played an additional time.",
+            "description": "The next “Wah” or “Cho” card you play is played an additional time.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -204179,7 +204188,7 @@
             "hasIcon": true,
             "id": "POWER.LULLABY_POWER",
             "name": "Lullaby",
-            "description": "When you gain every Melody, gain 20 Block.",
+            "description": "When you gain every Melody, gain 16 Block.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -204243,6 +204252,15 @@
             "id": "POWER.MINION_POWER",
             "name": "Minion",
             "description": "Minions abandon combat without their leader.",
+            "type": "Buff",
+            "v": 2,
+            "mod": "Slay the Spire 2"
+        },
+        {
+            "hasIcon": true,
+            "id": "POWER.MOCK_AFTER_CARD_DRAWN_POWER",
+            "name": "powers.MOCK_AFTER_CARD_DRAWN_POWER.title",
+            "description": "powers.MOCK_AFTER_CARD_DRAWN_POWER.description",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -204971,7 +204989,7 @@
             "hasIcon": true,
             "id": "POWER.SHOW_OFF_POWER",
             "name": "Show Off",
-            "description": "If a non-minion enemy dies this turn, permanently increase the Aim of this Show Off by 1.",
+            "description": "If your next Shot kills an enemy, permanently increase the Aim of this Show Off by 1.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -205124,7 +205142,7 @@
             "hasIcon": true,
             "id": "POWER.SONG_PATH_POWER",
             "name": "Song Path",
-            "description": "Whenever you gain a Cho Melody, gain 4 Block.",
+            "description": "Whenever you gain a “Cho” Melody, gain 4 Block.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -205277,7 +205295,7 @@
             "hasIcon": true,
             "id": "POWER.SUCK_POWER",
             "name": "Suck",
-            "description": "Whenever this creature deals unblocked attack damage, it gains 1 Strength.",
+            "description": "Whenever this creature deals unblocked attack damage to a player, it gains 1 Strength.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -205493,7 +205511,7 @@
             "hasIcon": true,
             "id": "POWER.TUNE_POWER",
             "name": "Tune",
-            "description": "Whenever you gain a Ki Melody, Upgrade a random card in your Hand.",
+            "description": "Whenever you gain a “Ki” Melody, gain 8 Aim.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -205556,7 +205574,7 @@
             "hasIcon": true,
             "id": "POWER.VIOLENT_CHORD_POWER",
             "name": "Violent Chord",
-            "description": "Whenever you gain a Wah Melody, deal 7 damage to ALL enemies.",
+            "description": "Whenever you gain a “Wah” Melody, deal 7 damage to a random enemy.",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -205646,7 +205664,7 @@
             "hasIcon": true,
             "id": "POWER.YAH_POWER",
             "name": "Yah!",
-            "description": "The first time you Dislodge an Arrow each turn, gain [E].",
+            "description": "Whenever you Dislodge an Arrow, gain [E].",
             "type": "Buff",
             "v": 2,
             "mod": "Slay the Spire 2"
@@ -217326,7 +217344,7 @@
         {
             "id": "BaseLib",
             "name": "BaseLib",
-            "version": "v3.4.8",
+            "version": "v3.4.9",
             "authors": [
                 "Alchyr"
             ],
