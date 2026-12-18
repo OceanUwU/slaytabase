@@ -217397,6 +217397,17 @@
             "stsVersion": 2
         },
         {
+            "id": "Seedline",
+            "name": "Seedline",
+            "version": "0.2.16",
+            "authors": [
+                "asHOH"
+            ],
+            "credits": "",
+            "description": "Keeps same-seed rewards, events and combat consistent across different routes and decisions. Replay seeds and compare runs floor by floor in Run History.\n\n[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843171761)",
+            "stsVersion": 2
+        },
+        {
             "id": "slay-the-spire-2",
             "name": "Slay the Spire 2",
             "version": "",
